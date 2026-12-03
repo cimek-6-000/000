@@ -105,14 +105,14 @@ function initializeBridge() {
             }
 
             let unityLoader = document.createElement('script')
-            unityLoader.src = 'Build/813700ccfaf64a0a3c57e3aa3166490b.loader.js'
+            unityLoader.src = 'https://cdn.jsdelivr.net/gh/cimek-6-000/000@de6f53f7f31d57a966d1be23d460699b16384646/g/Build/813700ccfaf64a0a3c57e3aa3166490b.loader.js'
             unityLoader.onload = () => {
                 createUnityInstance(
                     CANVAS,
                     {
-                        dataUrl: 'Build/dcb4bcbe427305cffc39a7f7cb21f787.data.unityweb',
-                        frameworkUrl: 'Build/882a1b062ac621555429e162bd23d2b7.framework.js.unityweb',
-                        codeUrl: 'Build/05c8c775cded05fecd3ec6e0588e9ee0.wasm.unityweb',
+                        dataUrl: 'https://cdn.jsdelivr.net/gh/cimek-6-000/000@de6f53f7f31d57a966d1be23d460699b16384646/g/Build/dcb4bcbe427305cffc39a7f7cb21f787.data.unityweb',
+                        frameworkUrl: 'https://cdn.jsdelivr.net/gh/cimek-6-000/000@de6f53f7f31d57a966d1be23d460699b16384646/g/Build/882a1b062ac621555429e162bd23d2b7.framework.js.unityweb',
+                        codeUrl: 'https://cdn.jsdelivr.net/gh/cimek-6-000/000@de6f53f7f31d57a966d1be23d460699b16384646/g/Build/05c8c775cded05fecd3ec6e0588e9ee0.wasm.unityweb',
                         streamingAssetsUrl: 'StreamingAssets',
                         companyName: 'MirraGames',
                         productName: 'Stickman Football',
